@@ -6,8 +6,8 @@ class Otari < Formula
 
   desc "Agent-side CLI for the Otari AI gateway: Claude Code gates and usage import"
   homepage "https://github.com/mozilla-ai/otari"
-  url "https://github.com/mozilla-ai/otari/releases/download/v0.61.0/otari_agent-0.61.0.tar.gz"
-  sha256 "ddbda0e4f861b5a21a7dfbcc9383c29f458823925e4445bce9aadc1ba98c3299"
+  url "https://github.com/mozilla-ai/otari/releases/download/v0.62.0/otari_agent-0.62.0.tar.gz"
+  sha256 "e67bfd71558f0e3397f867f89e506bebe1658047593a1fb7fb3cb51e85ee7a28"
   license "Apache-2.0"
 
   livecheck do
