@@ -1,25 +1,25 @@
 cask "cq" do
-  version "0.20.1"
+  version "0.21.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/mozilla-ai/cq/releases/download/cli/v0.20.1/cq_Darwin_x86_64.tar.gz"
-      sha256 "466db572e18d681f7f6b8116bb70251583e45fb2c1a35ff259da81ec7c05fd2e"
+      url "https://github.com/mozilla-ai/cq/releases/download/cli/v0.21.0/cq_Darwin_x86_64.tar.gz"
+      sha256 "42bb2b109c95a44f3e92729314e67d2a7bbea27845fe48f97c65076560c84991"
     end
     on_arm do
-      url "https://github.com/mozilla-ai/cq/releases/download/cli/v0.20.1/cq_Darwin_arm64.tar.gz"
-      sha256 "1e35bf768a0b429c654b28c7f5d6ab247cc786ba72d62b145696dec53a6289cb"
+      url "https://github.com/mozilla-ai/cq/releases/download/cli/v0.21.0/cq_Darwin_arm64.tar.gz"
+      sha256 "81220ee8044f9f79bec1905bb9fd32fc264b2ef7c92a4001873e1a9c867362bb"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mozilla-ai/cq/releases/download/cli/v0.20.1/cq_Linux_x86_64.tar.gz"
-      sha256 "2fe723fa3f07a3575c9f3c6df6e58a883483d41d740f05ba95b0b50441b29efd"
+      url "https://github.com/mozilla-ai/cq/releases/download/cli/v0.21.0/cq_Linux_x86_64.tar.gz"
+      sha256 "bc8610676a725c4507d9b0fe942b3c38f982d6fac31565486b51fa76fd4d0162"
     end
     on_arm do
-      url "https://github.com/mozilla-ai/cq/releases/download/cli/v0.20.1/cq_Linux_arm64.tar.gz"
-      sha256 "bb75b74b0bf802e89a8586294b25d0890f6e75ba1d91ef02fcfb9fbd3aa68e92"
+      url "https://github.com/mozilla-ai/cq/releases/download/cli/v0.21.0/cq_Linux_arm64.tar.gz"
+      sha256 "e5c6b14c216f2d94e2ee709c17283856f29cd620c9b5c53769714312a0b0a89a"
     end
   end
 
